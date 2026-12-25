@@ -1,0 +1,20 @@
+{
+  "name": "movie-api",
+  "version": "1.0.0",
+  "description": "Family movie watchlist API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Fionn Ross",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "5.2.1",
+    "helmet": "8.2.0",
+    "jsonwebtoken": "9.0.3"
+  }
+}
